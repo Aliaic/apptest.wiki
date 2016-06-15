@@ -1,4 +1,4 @@
-# 1.安装ruby
+### # 1.安装ruby
 （1）下载 rubyinstaller进行安装（我下载的独立安装包），勾选Add Ruby executables to your PATH
 （2）安装成功后：
 `$ ruby -v`
@@ -12,5 +12,5 @@
 （5） 命令行下进入devkit目录，运行 ruby dk.rb install
 （6）审查与安装命令：ruby dk.rb review，ruby dk.rb install
 # 3.配置appium
-gem install appium_lib ： 安装appium_lib（ruby对应的appiumclient） 的gem文件，然后就可以require ‘appium_lib’进行定位了
+`gem install appium_lib` ： 安装appium_lib（ruby对应的appiumclient） 的gem文件，然后就可以require ‘appium_lib’进行定位了
 
